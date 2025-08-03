@@ -1,0 +1,9 @@
+how many lines
+of text
+does this file
+have?
+is it one?
+Two?
+Three?
+Four?
+Nine?
